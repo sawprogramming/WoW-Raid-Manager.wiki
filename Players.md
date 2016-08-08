@@ -13,7 +13,8 @@ Fill in all of the information and click the "Add" button located at the bottom 
 
 ## Edit a Player
 To edit a Player's details in your raid group, click the blue button that looks like a square and a pencil on the corresponding table row for that player. This will open up a modal that looks like this:
-![Edit Player Modal](http://i.imgur.com/VZeZl1n.png)
+![Edit Player Modal](http://i.imgur.com/VZeZl1n.png)  
+Fill in all of the information and click the "Save" button to save the changes you made. Clicking the "Reset" button will reset the form to its initial state.
 * User Name - check the box if this user has an account on your website, then select the username that belongs to them. This is needed for disputes to function correctly.
 * Name - this should be the exact name of the character in-game.
 * Class - this should be the class of the character in-game.
