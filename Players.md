@@ -1,6 +1,6 @@
 # Players
-This section is about navigating through the Player page of the admin dashboard.
-![Admin Player Page](http://i.imgur.com/OsuVheY.png)
+This section is about navigating through the Player page of the admin dashboard, which contains all of the functions needed to manage who is part of your raid group.
+![Admin Player Page](http://i.imgur.com/YN1JY3g.png)
 
 ## Add a Player
 To add a Player to your raid group, click the "Add" button on the upper right hand corner of the table listing all of the players. Doing so will open up the following modal:
