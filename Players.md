@@ -1,1 +1,25 @@
-Players
+# Players
+This section is about navigating through the Player page of the admin dashboard.
+![Admin Player Page](http://i.imgur.com/OsuVheY.png)
+
+## Add a Player
+To add a Player to your raid group, click the "Add" button on the upper right hand corner of the table listing all of the players. Doing so will open up the following modal:
+![Add Player Modal](http://i.imgur.com/VIkZSIX.png)
+Fill in all of the information and click the "Add" button located at the bottom right of the modal and if everything checks out, the player will be added to your list (players must exist by that name and realm).
+* User Name - check the box if this user has an account on your website, then select the username that belongs to them. This is needed for disputes to function correctly.
+* Name - this should be the exact name of the character in-game
+* Class - this should be the class of the character in-game.
+* Realm - this should be the realm this character is on.
+
+## Edit a Player
+To edit a Player's details in your raid group, click the blue button that looks like a square and a pencil on the corresponding table row for that player. This will open up a modal that looks like this:
+![Edit Player Modal](http://i.imgur.com/VZeZl1n.png)
+* User Name - check the box if this user has an account on your website, then select the username that belongs to them. This is needed for disputes to function correctly.
+* Name - this should be the exact name of the character in-game.
+* Class - this should be the class of the character in-game.
+* Realm - this should be the realm this character is on.
+* Inactive/Active - this allows you to mark the player as either Inactive or Active. Inactive players will not be in the group attendance form in the dashboard, and they appear differently in the main user page.
+
+## Delete a Player
+
+## Settings
