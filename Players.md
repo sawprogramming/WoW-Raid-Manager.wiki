@@ -27,7 +27,7 @@ To delete a Player from your raid group, click on the red button that looks like
 Deleting a player will also remove all attendance and loot records for that player.
 
 # Settings
-The settings panel provides a form to change the information about your raid group.
+The settings panel provides a form to change the information about your raid group. Click on the drop-down menu for any option and click the Save button located on the bottom right of the panel to save changes.
 ![Player Settings Panel](http://i.imgur.com/Sw7Zj4R.png)  
 * Region - the region your raid group is in (required for fetching loot correctly)
 * Realm - the realm your raid group is based in
