@@ -1,4 +1,3 @@
-# Players
 This section is about navigating through the Player page of the admin dashboard, which contains all of the functions needed to manage who is part of your raid group.
 ![Admin Player Page](http://i.imgur.com/YN1JY3g.png)
 
