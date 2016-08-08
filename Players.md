@@ -23,7 +23,7 @@ Fill in all of the information and click the "Save" button to save the changes y
 ## Delete a Player
 To delete a Player from your raid group, click on the red button that looks like a X on the corresponding table row for that player. Doing so will open up a confirmation modal that looks like this:  
 ![Delete Player Modal](http://i.imgur.com/KKpFbcB.png)  
-Deleting a player will also remove all attendance and loot records for that player.
+Click on the "Delete" button located at the bottom right of the modal to confirm the deletion. Deleting a player will also remove all attendance and loot records for that player.
 
 # Settings
 The settings panel provides a form to change the information about your raid group. Click on the drop-down menu for any option, select what you want, and click the Save button located on the bottom right of the panel to save changes.
