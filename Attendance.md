@@ -1,1 +1,14 @@
-Attendance
+This section is about managing the controls in the Attendance page of the admin dashboard.
+![Admin Attendance Page](http://i.imgur.com/vy5tbAg.png)  
+
+## Add Attendance Record
+To create a new attendance record, click the "Add" button on the upper right hand corner of the table listing all of the attendance records. Doing so will open up the following modal:  
+![Add Attendance Modal](http://i.imgur.com/lPztZzf.png)  
+Fill out all of the fields and click the "Save" button located at the bottom right of the modal to create the new record.
+* Player - the player whom you wish to add the attendance record for.
+* Date - the day you wish this attendance record to be for.
+* Points - the points that were earned for this attendance record (Absent = 0, Present = 1)
+
+## Edit Attendance Record
+
+## Delete Attendance Record
