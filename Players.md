@@ -4,7 +4,7 @@ This section is about navigating through the Player page of the admin dashboard.
 
 ## Add a Player
 To add a Player to your raid group, click the "Add" button on the upper right hand corner of the table listing all of the players. Doing so will open up the following modal:
-![Add Player Modal](http://i.imgur.com/VIkZSIX.png)
+![Add Player Modal](http://i.imgur.com/20bkLjt.png)  
 Fill in all of the information and click the "Add" button located at the bottom right of the modal and if everything checks out, the player will be added to your list (players must exist by that name and realm).
 * User Name - check the box if this user has an account on your website, then select the username that belongs to them. This is needed for disputes to function correctly.
 * Name - this should be the exact name of the character in-game
