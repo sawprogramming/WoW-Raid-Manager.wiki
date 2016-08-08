@@ -18,3 +18,6 @@ Fill in all of the information and click the "Save" button to save the changes y
 * Points - the points that were earned for this attendance record (Absent = 0, Present = 1)
 
 ## Delete Attendance Record
+To delete an attendance record, click on the red button that looks like a X on the corresponding table row for that record. Doing so will open up a confirmation modal that looks like this:  
+![Delete Attendance Modal](http://i.imgur.com/XcRYxFh.png)  
+Click on the "Delete" button on the bottom right of the modal to confirm the deletion.
