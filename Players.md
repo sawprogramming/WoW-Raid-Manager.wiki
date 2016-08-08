@@ -22,5 +22,8 @@ Fill in all of the information and click the "Save" button to save the changes y
 * Inactive/Active - this allows you to mark the player as either Inactive or Active. Inactive players will not be in the group attendance form in the dashboard, and they appear differently in the main user page.
 
 ## Delete a Player
+To delete a Player from your raid group, click on the red button that looks like a X on the corresponding table row for that player. Doing so will open up a confirmation modal that looks like this:
+![Delete Player Modal](http://i.imgur.com/KKpFbcB.png)  
+Deleting a player will also remove all attendance and loot records for that player.
 
 ## Settings
