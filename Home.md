@@ -25,3 +25,6 @@ Here's the outline of the Wiki (or you can use the menu on the right to navigate
         * [Player Details](https://github.com/sawprogramming/WoW-Raid-Manager/wiki/User-UI#player-details)
         * [Creating Disputes](https://github.com/sawprogramming/WoW-Raid-Manager/wiki/User-UI#disputes)
     * [Raid Loot](https://github.com/sawprogramming/WoW-Raid-Manager/wiki/User-UI#raid-loot)
+
+
+_Note that the admin controls for this application are located in the Wordpress dashboard, under the title "Raid"_
