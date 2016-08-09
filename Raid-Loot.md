@@ -7,7 +7,7 @@ To delete a loot record, click on the red button that looks like a X on the corr
 Click on the "Delete" button located at the bottom right of the modal to confirm the deletion.
 
 # Settings
-The settings panel provides a form to change how often the application checks for new loot and which loot it records.
+The settings panel provides a form to change how often the application checks for new loot and which loot it records.  
 ![Raid Loot Settings Panel](http://i.imgur.com/VjJ42IY.png)  
 * Frequency - how often the application should check for new loot
 * Time - at which time the application should check for new loot
