@@ -23,4 +23,5 @@ Click on the points you believe you should have received, leave a comment (or do
 
 
 ## Raid Loot
-
+The Raid Loot panel of this page simply shows all of the loot acquisitions by the raid group for the time period given sorted by date descending. Hover over an item to see its details!  
+![User UI Raid Loot](http://i.imgur.com/NHP4sB6.png)
