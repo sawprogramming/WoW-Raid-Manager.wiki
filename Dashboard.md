@@ -19,3 +19,13 @@ Clicking on the Approve button on the bottom right of this modal will approve th
 To approve a dispute, click on the red X button on the row which has the dispute you wish to reject. Doing so will bring up a confirmation modal:  
 ![Reject Dispute Confirmation Modal](http://i.imgur.com/Dmbb4L2.png)  
 Clicking on the "Reject" button on the bottom right of this modal will reject the dispute and will not alter the corresponding attendance record.
+
+# Admin Functions
+Here you can change certain overall application settings.  
+![Admin Functions](http://i.imgur.com/6KnGmPa.png)  
+Change any of the settings and press the "Save" button located at the bottom right of the panel to save changes.
+* Frequency - how often to check for new realms 
+* Time - at which time to check for new realms
+* Backup - downloads a backup of all of the tables this application needs to run in csv format.
+* Restore - restores the database from a valid backup
+* Drop Tables on Uninstall - deletes the database if when you uninstall the application if enabled.
